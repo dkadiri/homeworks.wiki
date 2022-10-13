@@ -1,7 +1,7 @@
 ```
 Author: dkadiri
 Branch: example-task
-Commit: 607fa7ba606940bbe4cc815e8dcb8f3f8670ed1a
+Commit: 42d5bfeab102036f68a4c4a6da238c3e1973f96a
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
